@@ -2,7 +2,7 @@ Welcome to the otus-pdf wiki!
 
 Project roadmap
 * [ ] Create document basic information
-* [ ] Save document object as PDF
+* [x] Save document object as PDF
 * [ ] Page size and orientation
 * [ ] Simple text
 * [ ] Line-break
